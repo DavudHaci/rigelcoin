@@ -221,7 +221,7 @@ export const Ranking: React.FC = () => {
                     {/* Score column */}
                     <div className="flex w-[125px] shrink-0 flex-col items-center justify-center gap-1 border-r border-slate-800 px-3 lg:w-[145px]">
                       <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                        Note RigelCoin
+                        Note BetArtists
                       </span>
                       <div className="flex items-baseline">
                         <span className="text-3xl font-black leading-none tabular-nums text-sky-400 lg:text-[2.1rem]">

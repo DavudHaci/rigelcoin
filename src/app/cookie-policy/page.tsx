@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/data/operators";
 
 export const metadata: Metadata = {
-  title: "Gestion des Cookies & Traceurs · RigelCoin",
+  title: "Gestion des Cookies & Traceurs · BetArtists",
   description: "Politique relative aux cookies et traceurs conformément aux lignes directrices de la CNIL.",
 };
 

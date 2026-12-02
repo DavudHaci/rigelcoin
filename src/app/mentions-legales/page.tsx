@@ -3,8 +3,8 @@ import { SITE_CONFIG } from "@/data/operators";
 import { Building, ShieldCheck, Server, UserCheck, FileText } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Mentions Légales · RigelCoin",
-  description: "Mentions légales obligatoires (loi LCEN) du portail comparateur RigelCoin.",
+  title: "Mentions Légales · BetArtists",
+  description: "Mentions légales obligatoires (loi LCEN) du portail comparateur BetArtists.",
 };
 
 export default function MentionsLegalesPage() {
@@ -81,7 +81,7 @@ export default function MentionsLegalesPage() {
             <h2 className="text-lg font-black text-white">4. Statut juridique & Cadre ANJ</h2>
           </div>
           <p>
-            RigelCoin est un <strong className="text-white">site de comparaison indépendant</strong> et n&apos;est pas un opérateur de jeux d&apos;argent agréé. RigelCoin n&apos;exploite aucun logiciel de jeu d&apos;argent, ne collecte aucune mise et ne verse aucun gain.
+            BetArtists est un <strong className="text-white">site de comparaison indépendant</strong> et n&apos;est pas un opérateur de jeux d&apos;argent agréé. BetArtists n&apos;exploite aucun logiciel de jeu d&apos;argent, ne collecte aucune mise et ne verse aucun gain.
           </p>
           <p>
             Les opérateurs présentés dans nos classements sont tous titulaires d&apos;un agrément délivré par l&apos;ANJ (Autorité Nationale des Jeux - 99-101 rue Leblanc, 75015 Paris - anj.fr).
@@ -95,7 +95,7 @@ export default function MentionsLegalesPage() {
             <h2 className="text-lg font-black text-white">5. Déclaration de liens d&apos;intérêt (Affiliation)</h2>
           </div>
           <p>
-            En vertu des recommandations de l&apos;Autorité de Régulation Professionnelle de la Publicité (ARPP), des directives Google relatives aux sites d&apos;évaluation et du Code de la consommation français, l&apos;utilisateur est informé que les liens pointant vers les plateformes de jeux sont des liens d&apos;affiliation. RigelCoin est susceptible d&apos;être rémunéré pour chaque inscription réalisée via ces liens. Cette relation financière ne modifie pas la rigueur méthodologique de nos tests.
+            En vertu des recommandations de l&apos;Autorité de Régulation Professionnelle de la Publicité (ARPP), des directives Google relatives aux sites d&apos;évaluation et du Code de la consommation français, l&apos;utilisateur est informé que les liens pointant vers les plateformes de jeux sont des liens d&apos;affiliation. BetArtists est susceptible d&apos;être rémunéré pour chaque inscription réalisée via ces liens. Cette relation financière ne modifie pas la rigueur méthodologique de nos tests.
           </p>
         </section>
       </div>

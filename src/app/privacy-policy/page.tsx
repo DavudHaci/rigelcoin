@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/data/operators";
 
 export const metadata: Metadata = {
-  title: "Politique de Confidentialité (RGPD) · RigelCoin",
-  description: "Politique de traitement et protection des données personnelles sur RigelCoin.",
+  title: "Politique de Confidentialité (RGPD) · BetArtists",
+  description: "Politique de traitement et protection des données personnelles sur BetArtists.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
           <ul className="list-disc pl-5 space-y-1">
             <li>Données fournies volontairement dans le formulaire de contact (nom, adresse email).</li>
             <li>Données techniques de connexion anonymisées (adresse IP masquée, horodatage, navigateur) à des fins statistiques.</li>
-            <li>Aucune donnée bancaire, aucun historique de jeu et aucun document d&apos;identité n&apos;est jamais collecté par RigelCoin.</li>
+            <li>Aucune donnée bancaire, aucun historique de jeu et aucun document d&apos;identité n&apos;est jamais collecté par BetArtists.</li>
           </ul>
         </section>
 

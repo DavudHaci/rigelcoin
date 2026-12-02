@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/data/operators";
 
 export const metadata: Metadata = {
-  title: "Conditions Générales d'Utilisation · RigelCoin",
-  description: "Conditions d'utilisation du portail comparateur indépendant RigelCoin.",
+  title: "Conditions Générales d'Utilisation · BetArtists",
+  description: "Conditions d'utilisation du portail comparateur indépendant BetArtists.",
 };
 
 export default function TermsPage() {

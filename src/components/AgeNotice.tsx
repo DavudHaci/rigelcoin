@@ -7,14 +7,14 @@ export const AgeNotice: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
-    const verified = localStorage.getItem("rigelcoin_age_verified");
+    const verified = localStorage.getItem("betartists_age_verified");
     if (!verified) {
       setIsOpen(true);
     }
   }, []);
 
   const handleConfirm = () => {
-    localStorage.setItem("rigelcoin_age_verified", "true");
+    localStorage.setItem("betartists_age_verified", "true");
     setIsOpen(false);
   };
 

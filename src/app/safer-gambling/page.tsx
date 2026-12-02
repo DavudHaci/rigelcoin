@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ShieldAlert, PhoneCall, HelpCircle, UserX, Clock, Ban, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Jeu Responsable & Outils ANJ · RigelCoin",
+  title: "Jeu Responsable & Outils ANJ · BetArtists",
   description: "Dispositifs d'aide, auto-exclusion et conseils pour garder le jeu sous contrôle en France (ANJ, Joueurs Info Service, Evalujeu).",
 };
 
@@ -53,7 +53,7 @@ export default function SaferGamblingPage() {
 
       <div className="mt-8 space-y-6 text-xs sm:text-sm leading-relaxed text-slate-300 sm:text-base">
         <p className="text-base font-medium text-white">
-          RigelCoin promeut une approche éthique et responsable du jeu d&apos;argent. Parier doit impérativement rester une activité de loisir modérée et ne doit jamais mettre en péril l&apos;équilibre financier ou familial du joueur.
+          BetArtists promeut une approche éthique et responsable du jeu d&apos;argent. Parier doit impérativement rester une activité de loisir modérée et ne doit jamais mettre en péril l&apos;équilibre financier ou familial du joueur.
         </p>
 
         {/* Mandatory features */}

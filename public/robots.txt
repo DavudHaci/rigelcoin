@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.rigelcoin.com/sitemap.xml
+Sitemap: https://www.betartists.com/sitemap.xml

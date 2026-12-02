@@ -12,15 +12,15 @@ export const Footer: React.FC = () => {
           <div>
             <Link aria-label={`${SITE_CONFIG.brand}, accueil`} href="/" className="inline-flex items-center gap-2.5">
               <div className="flex size-8 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-sky-500 shadow-md text-white font-black text-sm">
-                RC
+                BA
               </div>
               <span className="text-[1.15rem] font-black leading-none tracking-tight text-white">
-                Rigel<span className="text-sky-400">Coin</span>
+                Bet<span className="text-sky-400">Artists</span>
               </span>
             </Link>
 
             <p className="mt-3.5 max-w-md text-xs sm:text-sm leading-relaxed text-slate-400">
-              RigelCoin (rigelcoin.com) est le comparateur indépendant de référence des plateformes de jeux d&apos;argent et de hasard en ligne agréées en France par l&apos;ANJ. Notre mission est d&apos;apporter clarté, transparence et sécurité aux parieurs français.
+              BetArtists (betartists.com) est le comparateur indépendant de référence des plateformes de jeux d&apos;argent et de hasard en ligne agréées en France par l&apos;ANJ. Notre mission est d&apos;apporter clarté, transparence et sécurité aux parieurs français.
             </p>
 
             <div className="mt-4 flex items-center gap-2 text-[11px] text-slate-400">

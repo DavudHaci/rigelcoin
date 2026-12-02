@@ -311,17 +311,17 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  name: "RigelCoin",
-  brand: "RigelCoin",
-  domain: "rigelcoin.com",
-  url: "https://www.rigelcoin.com",
-  email: "contact@rigelcoin.com",
-  title: "RigelCoin · Comparateur & Classement des Plateformes Agréées ANJ en France",
-  description: "Comparatif indépendant et transparent des plateformes de jeux en ligne, paris sportifs, poker et turf agréées par l'ANJ en France. 18+.",
+  name: "BetArtists",
+  brand: "BetArtists",
+  domain: "betartists.com",
+  url: "https://www.betartists.com",
+  email: "contact@betartists.com",
+  title: "BetArtists · L'Art du Pari & Classement des Plateformes Agréées ANJ en France",
+  description: "BetArtists compare les meilleures plateformes de paris sportifs, poker et turf agréées par l'ANJ en France. Analyses d'experts, cotes et retraits vérifiés. 18+.",
   anjHelpline: "joueurs-info-service.fr",
   anjPhone: "09 74 75 13 13",
   publisher: {
-    company: "RigelCoin Media SAS",
+    company: "BetArtists Media SAS",
     address: "24 rue de la Paix, 75002 Paris, France",
     registration: "RCS Paris B 912 345 678",
     director: "Alexandre Morin",
@@ -332,8 +332,8 @@ export const SITE_CONFIG: SiteConfig = {
 
 export const FAQ_ITEMS = [
   {
-    q: "Qu'est-ce qu'une plateforme de jeux en ligne sur RigelCoin ?",
-    a: "Sur RigelCoin (rigelcoin.com), une plateforme de jeux en ligne est la fiche détaillée d'un opérateur légal détenteur d'un agrément officiel délivré par l'ANJ (Autorité Nationale des Jeux). RigelCoin n'est pas un opérateur, ne propose aucun jeu d'argent, ne perçoit aucun dépôt et ne gère aucun compte joueur. Notre mission est d'éclairer le choix des utilisateurs de manière rigoureuse et indépendante.",
+    q: "Qu'est-ce qu'une plateforme de jeux en ligne sur BetArtists ?",
+    a: "Sur BetArtists (betartists.com), une plateforme de jeux en ligne est la fiche détaillée d'un opérateur légal détenteur d'un agrément officiel délivré par l'ANJ (Autorité Nationale des Jeux). BetArtists n'est pas un opérateur, ne propose aucun jeu d'argent, ne perçoit aucun dépôt et ne gère aucun compte joueur. Notre mission est d'éclairer le choix des utilisateurs de manière rigoureuse et indépendante.",
   },
   {
     q: "Quels types de jeux d'argent sont autorisés en ligne en France ?",
@@ -341,7 +341,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Comment ce comparateur est-il rémunéré (Google Ads & Affiliate Disclosure) ?",
-    a: "En totale conformité avec les directives de Google et le droit français de la consommation, nous déclarons que RigelCoin perçoit une commission de la part des opérateurs partenaires lorsqu'un utilisateur s'inscrit via un lien présent sur notre site. Cette rémunération permet de maintenir la gratuité totale de notre service, mais ne conditionne jamais notre note sur 10 ni notre sélection stricte d'opérateurs certifiés.",
+    a: "En totale conformité avec les directives de Google et le droit français de la consommation, nous déclarons que BetArtists perçoit une commission de la part des opérateurs partenaires lorsqu'un utilisateur s'inscrit via un lien présent sur notre site. Cette rémunération permet de maintenir la gratuité totale de notre service, mais ne conditionne jamais notre note sur 10 ni notre sélection stricte d'opérateurs certifiés.",
   },
   {
     q: "La note sur 10 garantit-elle des gains financiers ?",
@@ -349,7 +349,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Comment puis-je vérifier qu'un opérateur est bien agréé par l'ANJ ?",
-    a: "Tout opérateur légal en France doit obligatoirement figurer sur la 'Liste blanche' publiée et mise à jour sur le site officiel de l'ANJ (anj.fr) et exploiter un nom de domaine se terminant impérativement par .fr. Tous les liens sortants de RigelCoin dirigent exclusivement vers des opérateurs vérifiés disposant d'un numéro d'agrément en cours de validité.",
+    a: "Tout opérateur légal en France doit obligatoirement figurer sur la 'Liste blanche' publiée et mise à jour sur le site officiel de l'ANJ (anj.fr) et exploiter un nom de domaine se terminant impérativement par .fr. Tous les liens sortants de BetArtists dirigent exclusivement vers des opérateurs vérifiés disposant d'un numéro d'agrément en cours de validité.",
   },
   {
     q: "Que faire en cas de difficulté liée au jeu ou d'addiction ?",

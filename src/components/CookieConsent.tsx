@@ -8,19 +8,19 @@ export const CookieConsent: React.FC = () => {
   const [showBanner, setShowBanner] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem("rigelcoin_cookie_consent");
+    const consent = localStorage.getItem("betartists_cookie_consent");
     if (!consent) {
       setShowBanner(true);
     }
   }, []);
 
   const handleAccept = () => {
-    localStorage.setItem("rigelcoin_cookie_consent", "accepted");
+    localStorage.setItem("betartists_cookie_consent", "accepted");
     setShowBanner(false);
   };
 
   const handleDecline = () => {
-    localStorage.setItem("rigelcoin_cookie_consent", "declined");
+    localStorage.setItem("betartists_cookie_consent", "declined");
     setShowBanner(false);
   };
 
@@ -39,7 +39,7 @@ export const CookieConsent: React.FC = () => {
                 Gestion des cookies & respect de votre vie privée (CNIL / RGPD)
               </p>
               <p className="mt-1">
-                RigelCoin (rigelcoin.com) utilise des cookies techniques nécessaires au fonctionnement du site et des traceurs de redirection d&apos;affiliation vers les opérateurs agréés ANJ. Vous pouvez accepter ou refuser ces traceurs à tout moment. En savoir plus dans notre{" "}
+                BetArtists (betartists.com) utilise des cookies techniques nécessaires au fonctionnement du site et des traceurs de redirection d&apos;affiliation vers les opérateurs agréés ANJ. Vous pouvez accepter ou refuser ces traceurs à tout moment. En savoir plus dans notre{" "}
                 <Link href="/cookie-policy" className="text-sky-400 underline hover:text-sky-300">
                   politique des cookies
                 </Link>.

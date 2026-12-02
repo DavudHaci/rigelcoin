@@ -31,7 +31,7 @@ export const Hero: React.FC = () => {
 
       {/* Subtitle */}
       <p className="mt-2.5 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
-        RigelCoin analyse et compare les sites de jeux d&apos;argent en ligne agréés par l&apos;<strong>ANJ</strong> (Autorité Nationale des Jeux). Chaque plateforme est rigoureusement évaluée sur la rapidité des retraits, la transparence des bonus, l&apos;ergonomie mobile et le respect des outils de jeu responsable.
+        BetArtists analyse et compare les sites de jeux d&apos;argent en ligne agréés par l&apos;<strong>ANJ</strong> (Autorité Nationale des Jeux). Chaque plateforme est rigoureusement évaluée sur la rapidité des retraits, la transparence des bonus, l&apos;ergonomie mobile et le respect des outils de jeu responsable.
       </p>
 
       {/* Key Pill Badges */}
@@ -63,7 +63,7 @@ export const Hero: React.FC = () => {
               Transparence & Divulgation d&apos;affiliation (Conformité Google & Droit Français)
             </span>
             <p className="text-[11px] text-slate-300">
-              RigelCoin (rigelcoin.com) est un portail gratuit d&apos;information et de comparaison. Les liens sortants vers les opérateurs de jeux sont des liens d&apos;affiliation : nous pouvons percevoir une commission de la part des partenaires lorsque vous ouvrez un compte. Ces partenariats financent nos analyses mais n&apos;influencent en aucun cas l&apos;objectivité de nos critères ni les notes sur 10. Les jeux d&apos;argent ne garantissent aucun gain et comportent des risques de pertes financières.
+              BetArtists (betartists.com) est un portail gratuit d&apos;information et de comparaison. Les liens sortants vers les opérateurs de jeux sont des liens d&apos;affiliation : nous pouvons percevoir une commission de la part des partenaires lorsque vous ouvrez un compte. Ces partenariats financent nos analyses mais n&apos;influencent en aucun cas l&apos;objectivité de nos critères ni les notes sur 10. Les jeux d&apos;argent ne garantissent aucun gain et comportent des risques de pertes financières.
             </p>
           </div>
         </div>

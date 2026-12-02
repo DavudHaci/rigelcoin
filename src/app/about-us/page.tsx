@@ -4,8 +4,8 @@ import { ShieldCheck, Award, HeartHandshake, Eye, CheckCircle2 } from "lucide-re
 import { SITE_CONFIG } from "@/data/operators";
 
 export const metadata: Metadata = {
-  title: "À propos · RigelCoin",
-  description: "Découvrez la mission, la déontologie et les standards d'évaluation indépendante de RigelCoin en France.",
+  title: "À propos · BetArtists",
+  description: "Découvrez la mission, la déontologie et les standards d'évaluation indépendante de BetArtists en France.",
 };
 
 export default function AboutUsPage() {
@@ -22,7 +22,7 @@ export default function AboutUsPage() {
           Présentation & Ligne Éditoriale
         </p>
         <h1 className="mt-2 text-3xl font-black text-white sm:text-4xl">
-          À Propos de RigelCoin
+          À Propos de BetArtists
         </h1>
         <p className="mt-2 text-xs text-slate-400">
           Mis à jour le {today}
@@ -31,7 +31,7 @@ export default function AboutUsPage() {
 
       <div className="mt-8 space-y-6 text-xs sm:text-sm leading-relaxed text-slate-300 sm:text-base">
         <p className="text-base sm:text-lg font-medium text-white">
-          RigelCoin (rigelcoin.com) est un observatoire et comparateur indépendant spécialisé dans l&apos;analyse des plateformes de jeux d&apos;argent et de hasard régulées par l&apos;<strong>Autorité Nationale des Jeux (ANJ)</strong> en France.
+          BetArtists (betartists.com) est un observatoire et comparateur indépendant spécialisé dans l&apos;analyse des plateformes de jeux d&apos;argent et de hasard régulées par l&apos;<strong>Autorité Nationale des Jeux (ANJ)</strong> en France.
         </p>
 
         <section className="rounded-2xl border border-slate-800 bg-[#0d1527] p-6 space-y-3">
@@ -42,7 +42,7 @@ export default function AboutUsPage() {
             <h2 className="text-lg font-black text-white">Transparence du Modèle Économique (Google & ARPP)</h2>
           </div>
           <p>
-            Le service proposé sur RigelCoin est 100 % gratuit pour les utilisateurs. Pour financer le travail d&apos;enquête, les tests techniques et l&apos;hébergement, nous utilisons un modèle de rémunération à la performance (affiliation).
+            Le service proposé sur BetArtists est 100 % gratuit pour les utilisateurs. Pour financer le travail d&apos;enquête, les tests techniques et l&apos;hébergement, nous utilisons un modèle de rémunération à la performance (affiliation).
           </p>
           <p>
             Lorsqu&apos;un utilisateur ouvre un compte chez un opérateur agréé en passant par l&apos;un de nos liens de suivi, cet opérateur peut nous reverser une commission. Conformément à notre charte éthique :
@@ -62,7 +62,7 @@ export default function AboutUsPage() {
             <h2 className="text-lg font-black text-white">Respect Scrupuleux de la Législation Française</h2>
           </div>
           <p>
-            En France, la publicité pour les jeux d&apos;argent est strictement encadrée par le Code de la sécurité intérieure et les lignes directrices de l&apos;ANJ. RigelCoin applique rigoureusement ces règles :
+            En France, la publicité pour les jeux d&apos;argent est strictement encadrée par le Code de la sécurité intérieure et les lignes directrices de l&apos;ANJ. BetArtists applique rigoureusement ces règles :
           </p>
           <ul className="list-disc pl-5 space-y-1 text-xs sm:text-sm">
             <li>Interdiction stricte d&apos;accès aux mineurs de moins de 18 ans (filtre et message d&apos;avertissement systématique).</li>

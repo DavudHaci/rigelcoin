@@ -14,11 +14,11 @@ export const Header: React.FC = () => {
         {/* Brand Logo */}
         <Link aria-label={`${SITE_CONFIG.brand}, accueil`} href="/" className="group flex items-center gap-3">
           <div className="relative flex size-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 via-sky-500 to-indigo-700 shadow-md transition-transform group-hover:scale-105">
-            {/* RigelCoin icon */}
-            <svg viewBox="0 0 24 24" className="size-5 text-white" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="12" cy="12" r="10" />
-              <path d="M9 7h4a3 3 0 0 1 0 6H9V7z" />
-              <path d="M12 13l4 6" />
+            {/* BetArtists icon */}
+            <svg viewBox="0 0 24 24" className="size-5 text-white" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M6 4h7a4 4 0 0 1 0 8H6z" />
+              <path d="M6 12h8a4 4 0 0 1 0 8H6z" />
+              <line x1="6" y1="4" x2="6" y2="20" />
             </svg>
             {/* Small French flag pill indicator */}
             <span className="absolute -bottom-1 -right-1 flex h-2 w-3.5 overflow-hidden rounded-[2px] shadow-sm border border-slate-900">
@@ -30,10 +30,10 @@ export const Header: React.FC = () => {
 
           <div className="flex flex-col">
             <span className="text-[1.15rem] font-black leading-none tracking-tight text-white">
-              Rigel<span className="text-sky-400">Coin</span>
+              Bet<span className="text-sky-400">Artists</span>
             </span>
             <span className="text-[9px] font-bold uppercase tracking-widest text-slate-400">
-              Observatoire ANJ · France
+              L&apos;Observatoire du Pari · France
             </span>
           </div>
         </Link>
@@ -120,7 +120,7 @@ export const Header: React.FC = () => {
             className="block text-sm font-semibold text-slate-200 hover:text-sky-400"
             href="/about-us"
           >
-            À propos de RigelCoin
+            À propos de BetArtists
           </Link>
         </div>
       )}

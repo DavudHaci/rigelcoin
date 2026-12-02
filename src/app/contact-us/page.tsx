@@ -26,7 +26,7 @@ export default function ContactPage() {
           Contact & Rédaction
         </p>
         <h1 className="mt-2 text-3xl font-black text-white sm:text-4xl">
-          Contactez l&apos;Équipe RigelCoin
+          Contactez l&apos;Équipe BetArtists
         </h1>
         <p className="mt-2 text-xs sm:text-sm text-slate-400">
           Une question sur nos analyses, une erreur à signaler sur une fiche opérateur ou une demande d&apos;information.
@@ -157,7 +157,7 @@ export default function ContactPage() {
               Rappel d&apos;assistance aux joueurs
             </h3>
             <p className="leading-relaxed">
-              RigelCoin n&apos;est pas une salle de jeux et n&apos;intervient pas dans les litiges commerciaux entre parieurs et opérateurs agréés.
+              BetArtists n&apos;est pas une salle de jeux et n&apos;intervient pas dans les litiges commerciaux entre parieurs et opérateurs agréés.
             </p>
             <p className="leading-relaxed">
               En cas de réclamation concernant votre compte joueur, contactez le service client de l&apos;opérateur ou saisissez le <strong>Médiateur des Jeux en Ligne de l&apos;ANJ</strong>.

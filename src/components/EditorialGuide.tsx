@@ -78,7 +78,7 @@ export const EditorialGuide: React.FC = () => {
             En application de la loi française n° 2010-476 du 12 mai 2010 relative à l&apos;ouverture à la concurrence et à la régulation du secteur des jeux d&apos;argent et de hasard en ligne, <strong className="text-white">les jeux de casino en ligne (machines à sous, roulette, blackjack) sont strictement interdits d&apos;exploitation sur le territoire français</strong>.
           </p>
           <p>
-            Par conséquent, RigelCoin ne référence aucun site de casino illégal. Seules les trois catégories autorisées et encadrées par l&apos;ANJ (Paris Sportifs, Paris Hippiques et Poker en Ligne) sont présentées sur ce portail indépendant.
+            Par conséquent, BetArtists ne référence aucun site de casino illégal. Seules les trois catégories autorisées et encadrées par l&apos;ANJ (Paris Sportifs, Paris Hippiques et Poker en Ligne) sont présentées sur ce portail indépendant.
           </p>
         </div>
       </div>
